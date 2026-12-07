@@ -673,7 +673,7 @@ a{color:inherit}
 </div>
 
 <script>
-/* ===== Оплата: сума в гривнях → pay.spirritual.com/<сума>?d=<назва>&promo=<код> (monobank) ===== */
+/* ===== Оплата: сума в гривнях → pay.spirritual.com/<сума> (+ ?promo=<код>, лише якщо застосовано промокод) ===== */
 var CONFIG = {
   payUrl: "https://pay.spirritual.com/",           // до посилання дописується сума в гривнях
   promoUrl: "https://pay.spirritual.com/promo.php", // перевірка промокоду (знижку рахує сервер)
@@ -775,7 +775,6 @@ var BUILDER = {
     next.setAttribute("aria-busy", "true");
     var url = CONFIG.payUrl + String(Math.round(uah * 100) / 100);
     var q = [];
-    if (order) q.push("d=" + encodeURIComponent(order.t + (order.extra ? ": " + order.extra : "")));
     if (promo) q.push("promo=" + encodeURIComponent(promo.code));
     window.location.href = url + (q.length ? "?" + q.join("&") : "");
   }
