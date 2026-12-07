@@ -285,6 +285,85 @@ a{color:inherit}
 .lb-btn{display:grid;place-items:center;width:46px;height:46px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.08);color:#fff}
 .lb-btn svg{width:20px;height:20px}
 
+/* ===== Послуги (вітрина) ===== */
+.section-lead{margin:14px 0 0;max-width:58ch;color:var(--ink-soft)}
+.shop-grid{display:grid;gap:16px;margin-top:clamp(26px,4vw,40px)}
+@media (min-width:860px){.shop-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}}
+.offer{position:relative;display:flex;flex-direction:column;gap:14px;padding:26px 22px 22px;border-radius:22px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--line)}
+.offer.is-top{box-shadow:inset 0 0 0 1px var(--gold-soft),0 30px 60px -40px var(--btn-glow)}
+.offer-tag{position:absolute;top:-11px;left:22px;padding:4px 12px;border-radius:999px;background:var(--action-bg);color:var(--action-ink);font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.offer-ico{width:40px;height:40px;color:var(--gold)}
+.offer h3{margin:0;font-family:var(--serif);font-weight:400;font-size:clamp(22px,5vw,26px);line-height:1.15}
+.offer p{margin:0;color:var(--ink-soft);font-size:15px;line-height:1.55}
+.offer ul{display:grid;gap:8px;margin:0;padding:0;list-style:none;font-size:15px}
+.offer li{position:relative;padding-left:24px}
+.offer li::before{content:"";position:absolute;left:2px;top:.55em;width:10px;height:10px;background:var(--gold);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 0C12.6 7 17 11.4 24 12C17 12.6 12.6 17 12 24C11.4 17 7 12.6 0 12C7 11.4 11.4 7 12 0Z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 0C12.6 7 17 11.4 24 12C17 12.6 12.6 17 12 24C11.4 17 7 12.6 0 12C7 11.4 11.4 7 12 0Z'/%3E%3C/svg%3E") center/contain no-repeat}
+.offer-foot{margin-top:auto;display:flex;align-items:flex-end;justify-content:space-between;gap:12px;padding-top:16px;border-top:1px solid var(--line)}
+.offer-price{font-family:var(--serif);font-size:30px;line-height:1;color:var(--ink);white-space:nowrap}
+.offer-price small{display:block;margin-top:6px;font-family:var(--sans);font-size:13px;color:var(--ink-soft)}
+.btn-next.btn-buy{width:auto;flex:none;padding:14px 20px;font-size:16px}
+
+/* ===== Індивідуальна робота (конструктор) ===== */
+.builder{display:grid;gap:18px;margin-top:clamp(26px,4vw,40px)}
+@media (min-width:960px){.builder{grid-template-columns:minmax(0,1fr) 360px;align-items:start}}
+.b-steps{display:grid;gap:14px}
+.b-step{padding:20px;border-radius:20px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--line)}
+.b-step-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:14px}
+.b-step-k{display:block;margin-bottom:2px;color:var(--gold);font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.b-step h3{margin:0;font-family:var(--serif);font-weight:400;font-size:21px;line-height:1.2}
+.b-hint{color:var(--ink-soft);font-size:13px;text-align:right}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:10px 14px;border:1px solid var(--line);border-radius:999px;background:transparent;font-size:15px;transition:border-color .2s,background-color .2s}
+.chip:hover{border-color:var(--gold-soft)}
+.chip[aria-pressed="true"]{border-color:var(--gold);background:rgba(222,188,128,.12);color:#FBF1DC}
+.opts{display:grid;gap:10px}
+@media (min-width:640px){.opts.three{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.opt{display:flex;flex-direction:column;gap:4px;padding:14px 16px;border:1px solid var(--line);border-radius:16px;background:transparent;text-align:left;transition:border-color .2s,background-color .2s}
+.opt:hover{border-color:var(--gold-soft)}
+.opt[aria-pressed="true"]{border-color:var(--gold);background:rgba(222,188,128,.1)}
+.opt b{font-weight:600;font-size:16px}
+.opt span{color:var(--ink-soft);font-size:13px;line-height:1.4}
+.opt em{font-style:normal;color:var(--gold);font-weight:600;font-size:15px}
+.qty{display:flex;align-items:center;gap:12px}
+.qty-btn{display:grid;place-items:center;flex:none;width:46px;height:46px;padding:0;border:1px solid var(--line);border-radius:50%;background:transparent;font-size:22px;line-height:1}
+.qty-btn:disabled{opacity:.35;cursor:default}
+.qty-val{min-width:64px;text-align:center;font-family:var(--serif);font-size:34px;line-height:1}
+.qty input[type=range]{flex:1;min-width:0;accent-color:#E2B866;height:28px}
+.qty-note{margin:10px 0 0;color:var(--ink-soft);font-size:13px}
+.summary{position:sticky;top:20px;padding:24px 22px 22px;border-radius:22px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--gold-soft),0 34px 60px -40px var(--shadow)}
+.summary h3{margin:0 0 4px;color:var(--gold);font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.summary-t{margin:0 0 16px;font-family:var(--serif);font-size:22px;line-height:1.2}
+.sum-rows{display:grid;gap:9px;margin:0 0 16px;padding:0 0 16px;border-bottom:1px solid var(--line);font-size:15px}
+.sum-rows div{display:flex;justify-content:space-between;gap:12px}
+.sum-rows dt{color:var(--ink-soft)}
+.sum-rows dd{margin:0;text-align:right}
+.sum-rows .disc dd{color:var(--gold)}
+.sum-total{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:16px}
+.sum-total span{color:var(--ink-soft)}
+.sum-total b{font-family:var(--serif);font-weight:400;font-size:34px;line-height:1}
+.sum-fine{margin:12px 0 0;color:var(--ink-soft);font-size:13px;line-height:1.5;text-align:center}
+
+/* ===== Окно оплати: товар і промокод ===== */
+.pay-item{margin:-6px 0 16px;padding:14px 16px;border-radius:14px;background:var(--bg);box-shadow:inset 0 0 0 1px var(--line);text-align:left}
+.pay-item b{display:block;font-weight:600;font-size:16px;line-height:1.3}
+.pay-item span{display:block;margin-top:4px;color:var(--ink-soft);font-size:13px;line-height:1.45}
+.promo{margin:14px 0 0}
+.promo-open{display:block;margin:0 auto;padding:6px 4px;border:0;background:none;color:var(--gold);font-size:14px;text-decoration:underline;text-underline-offset:3px}
+.promo-row{display:flex;gap:8px}
+.promo-row .field{flex:1;padding:0 14px}
+.promo-row .field input{padding:12px 0;font-size:16px;text-transform:uppercase;letter-spacing:.06em}
+.promo-row .field input::placeholder{text-transform:none;letter-spacing:0;font-size:15px}
+.promo-apply{flex:none;padding:0 16px;border:1px solid var(--gold-soft);border-radius:14px;background:transparent;color:var(--gold);font-weight:600;font-size:15px}
+.promo-apply[aria-busy="true"]{opacity:.6;cursor:progress}
+.promo-msg{min-height:20px;margin:8px 2px 0;font-size:13px;color:var(--ink-soft)}
+.promo-msg.is-error{color:var(--err)}
+.promo-on{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;border-radius:12px;background:rgba(222,188,128,.1);box-shadow:inset 0 0 0 1px var(--gold-soft);font-size:14px}
+.promo-on b{color:var(--gold);letter-spacing:.06em}
+.promo-x{padding:4px 6px;border:0;background:none;color:var(--ink-soft);font-size:13px;text-decoration:underline}
+.pay-note s{color:var(--ink-soft);font-weight:400;margin-right:6px}
+.chip:disabled{opacity:.35;cursor:default}
+.pay [hidden],.summary [hidden]{display:none!important}
+
 /* ===== Подвал ===== */
 .site-footer{border-top:1px solid var(--line);padding:clamp(36px,6vw,56px) 0 clamp(40px,7vw,64px);color:var(--ink-soft);font-size:15px;line-height:1.6}
 .site-footer .wrap{display:grid;gap:18px}
@@ -346,6 +425,135 @@ a{color:inherit}
       <div class="about-copy">
         <p class="lead">Допомагаю знайти внутрішню гармонію, почути себе та зрозуміти, куди рухатися далі, коли життя ставить складні запитання. Через духовні практики, роботу з енергією та глибоке самопізнання допомагаю побачити нові можливості, розібратися у стосунках і відкритися позитивним змінам.</p>
         <p>Мій підхід — це уважність до вашої історії, дбайливий супровід і пошук індивідуального шляху до внутрішнього балансу, любові та достатку. Іноді достатньо подивитися на ситуацію під іншим кутом, щоб побачити можливості, які раніше залишалися непоміченими.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section shop" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <h2 class="section-title" id="services-title">Послуги</h2>
+      <p class="section-lead">Оберіть формат, який відгукується саме зараз. Оплата онлайн карткою, Apple Pay або Google Pay — після оплати я напишу вам протягом дня, щоб домовитися про деталі.</p>
+
+      <div class="shop-grid">
+        <article class="offer">
+          <svg class="offer-ico" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="9" y="5" width="22" height="30" rx="3"/><path d="M20 12c.3 3.4 2.6 5.7 6 6-3.4.3-5.7 2.6-6 6-.3-3.4-2.6-5.7-6-6 3.4-.3 5.7-2.6 6-6Z"/></svg>
+          <h3>Відповідь Всесвіту</h3>
+          <p>Коли потрібна ясність в одному конкретному питанні: варто чи ні, чого чекати, як вчинити.</p>
+          <ul>
+            <li>Розклад на картах Таро на ваше питання</li>
+            <li>Письмове тлумачення і порада, що робити далі</li>
+            <li>Відповідь у месенджері протягом 24 годин</li>
+          </ul>
+          <div class="offer-foot">
+            <div class="offer-price">500 ₴<small>1 питання</small></div>
+            <button class="btn-next btn-buy" type="button" data-buy="answer"><span class="lbl">Обрати</span></button>
+          </div>
+        </article>
+
+        <article class="offer is-top">
+          <span class="offer-tag">Найчастіше обирають</span>
+          <svg class="offer-ico" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="20" cy="20" r="14"/><circle cx="20" cy="20" r="8" opacity=".6"/><circle cx="20" cy="20" r="2.2" fill="currentColor"/><path d="M20 2v5M20 33v5M2 20h5M33 20h5"/></svg>
+          <h3>Енергетична діагностика</h3>
+          <p>Подивимося, що забирає ваші сили і заважає рухатися вперед — у стосунках, фінансах чи самореалізації.</p>
+          <ul>
+            <li>Аналіз вашого енергетичного стану</li>
+            <li>Виявлення блоків і їхніх причин</li>
+            <li>Голосовий розбір 15–20 хвилин</li>
+            <li>Персональна практика очищення</li>
+          </ul>
+          <div class="offer-foot">
+            <div class="offer-price">1 000 ₴<small>розбір + практика</small></div>
+            <button class="btn-next btn-buy" type="button" data-buy="diagnostics"><span class="lbl">Обрати</span></button>
+          </div>
+        </article>
+
+        <article class="offer">
+          <svg class="offer-ico" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M8 34V18a12 12 0 0 1 24 0v16Z"/><path d="M20 15c.25 2.8 2.2 4.75 5 5-2.8.25-4.75 2.2-5 5-.25-2.8-2.2-4.75-5-5 2.8-.25 4.75-2.2 5-5Z"/><path d="M4 34h32"/></svg>
+          <h3>Глибинна сесія</h3>
+          <p>Особиста онлайн-зустріч, щоб розібратися в ситуації до самого кореня і знайти свій шлях далі.</p>
+          <ul>
+            <li>Онлайн-зустріч 60 хвилин</li>
+            <li>Розбір ситуації та її причин</li>
+            <li>Покроковий план дій на 30 днів</li>
+            <li>Медитація-запис для щоденної практики</li>
+          </ul>
+          <div class="offer-foot">
+            <div class="offer-price">2 500 ₴<small>60 хвилин</small></div>
+            <button class="btn-next btn-buy" type="button" data-buy="session"><span class="lbl">Обрати</span></button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section personal" id="personal" aria-labelledby="personal-title">
+    <div class="wrap">
+      <h2 class="section-title" id="personal-title">Індивідуальна робота</h2>
+      <p class="section-lead">Зберіть супровід під себе: напрям, формат, кількість зустрічей і ритм. Чим більше сесій — тим більша знижка. Сума рахується автоматично.</p>
+
+      <div class="builder">
+        <div class="b-steps">
+          <div class="b-step">
+            <div class="b-step-h"><div><span class="b-step-k">Крок 1</span><h3>Напрям</h3></div></div>
+            <div class="chips" role="group" aria-label="Напрям" id="b-topic">
+              <button class="chip" type="button" data-v="Стосунки і кохання" aria-pressed="true">Стосунки і кохання</button>
+              <button class="chip" type="button" data-v="Фінанси і достаток" aria-pressed="false">Фінанси і достаток</button>
+              <button class="chip" type="button" data-v="Призначення і шлях" aria-pressed="false">Призначення і шлях</button>
+              <button class="chip" type="button" data-v="Внутрішній баланс" aria-pressed="false">Внутрішній баланс</button>
+            </div>
+          </div>
+
+          <div class="b-step">
+            <div class="b-step-h"><div><span class="b-step-k">Крок 2</span><h3>Формат сесії</h3></div></div>
+            <div class="opts three" role="group" aria-label="Формат сесії" id="b-format">
+              <button class="opt" type="button" data-v="text" aria-pressed="false"><b>Письмовий супровід</b><span>Розбір, практики і відповіді в месенджері</span><em>1 200 ₴ / сесія</em></button>
+              <button class="opt" type="button" data-v="online" aria-pressed="true"><b>Онлайн-сесія</b><span>Відеозустріч 60 хвилин</span><em>2 500 ₴ / сесія</em></button>
+              <button class="opt" type="button" data-v="deep" aria-pressed="false"><b>Глибинна сесія</b><span>Відеозустріч 90 хвилин з практикою</span><em>3 500 ₴ / сесія</em></button>
+            </div>
+          </div>
+
+          <div class="b-step">
+            <div class="b-step-h"><div><span class="b-step-k">Крок 3</span><h3>Кількість сесій</h3></div><span class="b-hint" id="b-max">Разом до 40 000 ₴</span></div>
+            <div class="qty">
+              <button class="qty-btn" type="button" id="b-minus" aria-label="Менше сесій">−</button>
+              <output class="qty-val" id="b-qty-val" for="b-qty">5</output>
+              <button class="qty-btn" type="button" id="b-plus" aria-label="Більше сесій">+</button>
+              <input type="range" id="b-qty" min="1" max="13" step="1" value="5" aria-label="Кількість сесій">
+            </div>
+            <div class="chips" style="margin-top:14px" role="group" aria-label="Швидкий вибір" id="b-quick">
+              <button class="chip" type="button" data-v="1" aria-pressed="false">1</button>
+              <button class="chip" type="button" data-v="3" aria-pressed="false">3 · −5%</button>
+              <button class="chip" type="button" data-v="6" aria-pressed="false">6 · −10%</button>
+              <button class="chip" type="button" data-v="10" aria-pressed="false">10 · −15%</button>
+            </div>
+            <p class="qty-note">Знижка за пакет: від 3 сесій −5%, від 6 −10%, від 10 −15%.</p>
+          </div>
+
+          <div class="b-step">
+            <div class="b-step-h"><div><span class="b-step-k">Крок 4</span><h3>Ритм зустрічей</h3></div></div>
+            <div class="opts three" role="group" aria-label="Ритм зустрічей" id="b-rhythm">
+              <button class="opt" type="button" data-v="1" aria-pressed="true"><b>1 раз на тиждень</b><span>спокійно, з часом на практику</span></button>
+              <button class="opt" type="button" data-v="2" aria-pressed="false"><b>2 рази на тиждень</b><span>оптимально для змін</span></button>
+              <button class="opt" type="button" data-v="3" aria-pressed="false"><b>3 рази на тиждень</b><span>інтенсив</span></button>
+            </div>
+          </div>
+        </div>
+
+        <aside class="summary" aria-live="polite">
+          <h3>Ваш супровід</h3>
+          <p class="summary-t" id="s-title">Онлайн-сесія</p>
+          <dl class="sum-rows">
+            <div><dt>Напрям</dt><dd id="s-topic">—</dd></div>
+            <div><dt>Сесій</dt><dd id="s-qty">—</dd></div>
+            <div><dt>Ціна сесії</dt><dd id="s-price">—</dd></div>
+            <div><dt>Ритм</dt><dd id="s-rhythm">—</dd></div>
+            <div><dt>Триватиме приблизно</dt><dd id="s-weeks">—</dd></div>
+            <div class="disc" id="s-disc-row" hidden><dt>Знижка за пакет</dt><dd id="s-disc">—</dd></div>
+          </dl>
+          <div class="sum-total"><span>Разом</span><b id="s-total">—</b></div>
+          <button class="btn-next" type="button" id="b-checkout"><span class="lbl">Оформити</span></button>
+          <p class="sum-fine">Промокод можна ввести на наступному кроці. Після оплати я напишу вам, щоб узгодити дати.</p>
+        </aside>
       </div>
     </div>
   </section>
@@ -426,13 +634,28 @@ a{color:inherit}
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
     </button>
     <h2 class="pay-title" id="pay-title">ОПЛАТА</h2>
-    <label class="field">
+    <div class="pay-item" id="pay-item" hidden><b id="pay-item-t"></b><span id="pay-item-d"></span></div>
+    <label class="field" id="pay-field">
       <span class="sr-only">Сума в гривнях</span>
       <input id="pay-amount" type="text" inputmode="decimal" autocomplete="off" enterkeyhint="go" placeholder="Сума в гривнях">
       <span class="field-cur" aria-hidden="true">₴</span>
     </label>
+    <div class="promo" id="promo">
+      <button class="promo-open" id="promo-open" type="button">Маю промокод</button>
+      <div id="promo-form" hidden>
+        <div class="promo-row">
+          <label class="field"><span class="sr-only">Промокод</span><input id="promo-input" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="30" enterkeyhint="done" placeholder="Промокод"></label>
+          <button class="promo-apply" id="promo-apply" type="button">Застосувати</button>
+        </div>
+        <p class="promo-msg" id="promo-msg" aria-live="polite"></p>
+      </div>
+      <div class="promo-on" id="promo-on" hidden>
+        <span>Промокод <b id="promo-code"></b> · <span id="promo-label"></span></span>
+        <button class="promo-x" id="promo-x" type="button">Прибрати</button>
+      </div>
+    </div>
     <p class="pay-note" id="pay-note" aria-live="polite"></p>
-    <button class="btn-next" id="pay-next" type="button"><span class="lbl">Далі</span></button>
+    <button class="btn-next" id="pay-next" type="button"><span class="lbl">Перейти до оплати</span></button>
   </div>
 </div>
 
@@ -450,36 +673,74 @@ a{color:inherit}
 </div>
 
 <script>
-/* ===== Оплата: сумма в гривнях → pay.spirritual.com/<сумма> (monobank) ===== */
+/* ===== Оплата: сума в гривнях → pay.spirritual.com/<сума>?d=<назва>&promo=<код> (monobank) ===== */
 var CONFIG = {
-  payUrl: "https://pay.spirritual.com/",   // к ссылке дописывается сумма в гривнях
+  payUrl: "https://pay.spirritual.com/",           // до посилання дописується сума в гривнях
+  promoUrl: "https://pay.spirritual.com/promo.php", // перевірка промокоду (знижку рахує сервер)
   currencySign: "₴",
-  minUah: 1,                                // минимальная сумма, грн
-  maxUah: 100000                            // максимальная сумма, грн
+  minUah: 1,
+  maxUah: 100000
+};
+
+/* Товари вітрини */
+var PRODUCTS = {
+  answer:      { t: "Відповідь Всесвіту",      d: "Розклад Таро на 1 питання з письмовим тлумаченням і порадою", a: 500 },
+  diagnostics: { t: "Енергетична діагностика", d: "Аналіз стану, блоки, голосовий розбір і практика очищення",    a: 1000 },
+  session:     { t: "Глибинна сесія",          d: "Онлайн-зустріч 60 хв, план дій на 30 днів і медитація",        a: 2500 }
+};
+
+/* Конструктор індивідуальної роботи */
+var BUILDER = {
+  max: 40000,      // максимальна сума, ₴
+  maxQty: 30,
+  formats: {
+    text:   { t: "Письмовий супровід", s: "письмова сесія", p: 1200 },
+    online: { t: "Онлайн-сесія 60 хв", s: "онлайн-сесія",   p: 2500 },
+    deep:   { t: "Глибинна сесія 90 хв", s: "глибинна сесія", p: 3500 }
+  },
+  discount: function (n) { return n >= 10 ? 15 : n >= 6 ? 10 : n >= 3 ? 5 : 0; } // % за пакет
 };
 
 (function () {
   "use strict";
 
+  function plural(n, one, few, many) {
+    var a = n % 10, b = n % 100;
+    return a === 1 && b !== 11 ? one : a >= 2 && a <= 4 && (b < 12 || b > 14) ? few : many;
+  }
+  function fmtUah(n) { return n.toLocaleString("uk-UA", { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 }) + " " + CONFIG.currencySign; }
+
   /* ---------- Окно оплаты ---------- */
   var pay = document.getElementById("pay");
   var input = document.getElementById("pay-amount");
+  var field = document.getElementById("pay-field");
   var note = document.getElementById("pay-note");
   var next = document.getElementById("pay-next");
+  var item = document.getElementById("pay-item");
   var lastTrigger = null;
+  var order = null;   // { t, d, a } — товар або конструктор; null — довільна сума
+  var promo = null;   // { code, type, value, label }
 
-  function fmtUah(n) { return n.toLocaleString("uk-UA", { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 }); }
   function parseAmount(s) {
     s = String(s).replace(/\s/g, "").replace(",", ".");
     if (!/^\d+(\.\d{0,2})?$/.test(s)) return NaN;
     return parseFloat(s);
   }
+  function baseAmount() { return order ? order.a : parseAmount(input.value); }
+  function withPromo(uah) {               // так само, як рахує сервер
+    if (!promo) return uah;
+    var kop = Math.round(uah * 100);
+    if (promo.type === "percent") kop = Math.round(kop * (100 - promo.value) / 100);
+    else kop -= Math.round(promo.value * 100);
+    return Math.max(100, kop) / 100;
+  }
   function render() {
     if (pay.hidden) return;
     note.classList.remove("is-error");
-    var uah = parseAmount(input.value);
+    var uah = baseAmount();
     if (uah >= CONFIG.minUah && uah <= CONFIG.maxUah) {
-      note.innerHTML = "<strong>До сплати: " + fmtUah(uah) + " " + CONFIG.currencySign + "</strong><span>Безпечна оплата карткою через monobank</span>";
+      var fin = withPromo(uah);
+      note.innerHTML = "<strong>До сплати: " + (fin !== uah ? "<s>" + fmtUah(uah) + "</s>" : "") + fmtUah(fin) + "</strong><span>Безпечна оплата карткою через monobank</span>";
     } else {
       setNote("Безпечна оплата карткою, Apple Pay або Google Pay через monobank");
     }
@@ -487,12 +748,19 @@ var CONFIG = {
   function setNote(text) { var s = document.createElement("span"); s.textContent = text; note.textContent = ""; note.appendChild(s); }
   function showError(msg) { note.classList.add("is-error"); setNote(msg); }
 
-  function openPay(trigger) {
+  function openPay(trigger, o) {
     lastTrigger = trigger;
+    order = o || null;
+    item.hidden = !order;
+    field.hidden = !!order;
+    if (order) {
+      document.getElementById("pay-item-t").textContent = order.t;
+      document.getElementById("pay-item-d").textContent = order.d;
+    }
     pay.hidden = false;
     document.documentElement.classList.add("lock");
     render();
-    input.focus();
+    (order ? next : input).focus();
   }
   function closePay() {
     pay.hidden = true;
@@ -500,13 +768,16 @@ var CONFIG = {
     if (lastTrigger) lastTrigger.focus({ preventScroll: true });
   }
   function submit() {
-    var uah = parseAmount(input.value);
-    if (!input.value.trim() || !(uah > 0)) { showError("Введіть суму в гривнях"); input.focus(); return; }
-    if (uah < CONFIG.minUah) { showError("Мінімальна сума — " + fmtUah(CONFIG.minUah) + " " + CONFIG.currencySign); input.focus(); return; }
-    if (uah > CONFIG.maxUah) { showError("Максимальна сума — " + fmtUah(CONFIG.maxUah) + " " + CONFIG.currencySign); input.focus(); return; }
+    var uah = baseAmount();
+    if (!order && (!input.value.trim() || !(uah > 0))) { showError("Введіть суму в гривнях"); input.focus(); return; }
+    if (uah < CONFIG.minUah) { showError("Мінімальна сума — " + fmtUah(CONFIG.minUah)); input.focus(); return; }
+    if (uah > CONFIG.maxUah) { showError("Максимальна сума — " + fmtUah(CONFIG.maxUah)); input.focus(); return; }
     next.setAttribute("aria-busy", "true");
-    var sum = String(Math.round(uah * 100) / 100);
-    window.location.href = CONFIG.payUrl + sum;
+    var url = CONFIG.payUrl + String(Math.round(uah * 100) / 100);
+    var q = [];
+    if (order) q.push("d=" + encodeURIComponent(order.t + (order.extra ? ": " + order.extra : "")));
+    if (promo) q.push("promo=" + encodeURIComponent(promo.code));
+    window.location.href = url + (q.length ? "?" + q.join("&") : "");
   }
 
   input.addEventListener("input", function () {
@@ -518,9 +789,101 @@ var CONFIG = {
   });
   input.addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); submit(); } });
   next.addEventListener("click", submit);
-  document.querySelectorAll("[data-pay]").forEach(function (b) { b.addEventListener("click", function () { openPay(b); }); });
+  document.querySelectorAll("[data-pay]").forEach(function (b) { b.addEventListener("click", function () { openPay(b, null); }); });
+  document.querySelectorAll("[data-buy]").forEach(function (b) {
+    b.addEventListener("click", function () { openPay(b, PRODUCTS[b.getAttribute("data-buy")]); });
+  });
   pay.querySelectorAll("[data-close]").forEach(function (b) { b.addEventListener("click", closePay); });
   window.addEventListener("pageshow", function () { next.removeAttribute("aria-busy"); });
+
+  /* ---------- Промокод ---------- */
+  var pOpen = document.getElementById("promo-open"), pForm = document.getElementById("promo-form"),
+      pInput = document.getElementById("promo-input"), pApply = document.getElementById("promo-apply"),
+      pMsg = document.getElementById("promo-msg"), pOn = document.getElementById("promo-on");
+  function promoView() {
+    pOn.hidden = !promo;
+    pOpen.hidden = !!promo || !pForm.hidden;
+    if (promo) {
+      pForm.hidden = true;
+      document.getElementById("promo-code").textContent = promo.code;
+      document.getElementById("promo-label").textContent = promo.label;
+    }
+    render();
+  }
+  function promoMsg(t, err) { pMsg.textContent = t; pMsg.classList.toggle("is-error", !!err); }
+  pOpen.addEventListener("click", function () { pForm.hidden = false; pOpen.hidden = true; pInput.focus(); });
+  function applyPromo() {
+    var code = pInput.value.trim().toUpperCase().replace(/[^A-Z0-9_-]/g, "");
+    if (!code) { promoMsg("Введіть промокод", true); pInput.focus(); return; }
+    pApply.setAttribute("aria-busy", "true"); promoMsg("Перевіряємо…");
+    fetch(CONFIG.promoUrl + "?code=" + encodeURIComponent(code), { cache: "no-store" })
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (d && d.ok) { promo = { code: d.code, type: d.type, value: Number(d.value), label: d.label }; promoMsg(""); pInput.value = ""; promoView(); next.focus(); }
+        else promoMsg((d && d.error) || "Промокод не знайдено", true);
+      })
+      .catch(function () { promoMsg("Не вдалося перевірити промокод. Спробуйте ще раз.", true); })
+      .finally(function () { pApply.removeAttribute("aria-busy"); });
+  }
+  pApply.addEventListener("click", applyPromo);
+  pInput.addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); applyPromo(); } });
+  document.getElementById("promo-x").addEventListener("click", function () { promo = null; promoView(); pOpen.focus(); });
+
+  /* ---------- Конструктор індивідуальної роботи ---------- */
+  var bTopic = "Стосунки і кохання", bFormat = "online", bQty = 5, bRhythm = 1;
+  var range = document.getElementById("b-qty"), qtyVal = document.getElementById("b-qty-val");
+  var minus = document.getElementById("b-minus"), plus = document.getElementById("b-plus");
+  function bTotal(n, f) { return Math.round(n * BUILDER.formats[f].p * (100 - BUILDER.discount(n)) / 100); }
+  function bMax(f) { var n = 1; while (n < BUILDER.maxQty && bTotal(n + 1, f) <= BUILDER.max) n++; return n; }
+  function pressGroup(id, v) {
+    document.querySelectorAll("#" + id + " [data-v]").forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-v") === String(v) ? "true" : "false"); });
+  }
+  function bRender() {
+    var f = BUILDER.formats[bFormat], max = bMax(bFormat);
+    if (bQty > max) bQty = max;
+    if (bQty < 1) bQty = 1;
+    range.max = max; range.value = bQty; qtyVal.textContent = bQty;
+    minus.disabled = bQty <= 1; plus.disabled = bQty >= max;
+    document.querySelectorAll("#b-quick [data-v]").forEach(function (b) {
+      var v = Number(b.getAttribute("data-v"));
+      b.disabled = v > max; b.setAttribute("aria-pressed", v === bQty ? "true" : "false");
+    });
+    document.getElementById("b-max").textContent = "до " + max + " " + plural(max, "сесії", "сесій", "сесій") + " · разом до " + fmtUah(BUILDER.max);
+    var disc = BUILDER.discount(bQty), full = bQty * f.p, total = bTotal(bQty, bFormat), weeks = Math.ceil(bQty / bRhythm);
+    document.getElementById("s-title").textContent = f.t;
+    document.getElementById("s-topic").textContent = bTopic;
+    document.getElementById("s-qty").textContent = bQty;
+    document.getElementById("s-price").textContent = fmtUah(f.p);
+    document.getElementById("s-rhythm").textContent = bRhythm + " " + plural(bRhythm, "раз", "рази", "разів") + " на тиждень";
+    document.getElementById("s-weeks").textContent = weeks + " " + plural(weeks, "тиждень", "тижні", "тижнів");
+    document.getElementById("s-disc-row").hidden = !disc;
+    document.getElementById("s-disc").textContent = "−" + disc + "% (−" + fmtUah(full - total) + ")";
+    document.getElementById("s-total").textContent = fmtUah(total);
+  }
+  function bindGroup(id, set) {
+    document.querySelectorAll("#" + id + " [data-v]").forEach(function (b) {
+      b.addEventListener("click", function () { set(b.getAttribute("data-v")); pressGroup(id, b.getAttribute("data-v")); bRender(); });
+    });
+  }
+  bindGroup("b-topic", function (v) { bTopic = v; });
+  bindGroup("b-format", function (v) { bFormat = v; });
+  bindGroup("b-rhythm", function (v) { bRhythm = Number(v); });
+  document.querySelectorAll("#b-quick [data-v]").forEach(function (b) {
+    b.addEventListener("click", function () { bQty = Number(b.getAttribute("data-v")); bRender(); });
+  });
+  range.addEventListener("input", function () { bQty = Number(range.value); bRender(); });
+  minus.addEventListener("click", function () { bQty--; bRender(); });
+  plus.addEventListener("click", function () { bQty++; bRender(); });
+  document.getElementById("b-checkout").addEventListener("click", function (e) {
+    var f = BUILDER.formats[bFormat];
+    openPay(e.currentTarget, {
+      t: "Індивідуальна робота",
+      d: f.t + " × " + bQty + " · " + bTopic + " · " + bRhythm + " " + plural(bRhythm, "раз", "рази", "разів") + " на тиждень",
+      extra: f.s + " × " + bQty + ", " + bTopic,
+      a: bTotal(bQty, bFormat)
+    });
+  });
+  bRender();
 
   /* ---------- Карусели ---------- */
   var groups = {};
