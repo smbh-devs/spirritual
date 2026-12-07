@@ -431,7 +431,7 @@ a{color:inherit}
 
   <section class="section shop" id="services" aria-labelledby="services-title">
     <div class="wrap">
-      <h2 class="section-title" id="services-title">Послуги</h2>
+      <h2 class="section-title" id="services-title" tabindex="-1" style="outline:none">Послуги</h2>
       <p class="section-lead">Оберіть формат, який відгукується саме зараз. Оплата онлайн карткою, Apple Pay або Google Pay — після оплати я напишу вам протягом дня, щоб домовитися про деталі.</p>
 
       <div class="shop-grid">
@@ -788,7 +788,17 @@ var BUILDER = {
   });
   input.addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); submit(); } });
   next.addEventListener("click", submit);
-  document.querySelectorAll("[data-pay]").forEach(function (b) { b.addEventListener("click", function () { openPay(b, null); }); });
+  /* Кнопки «ОПЛАТА» ведуть до вітрини послуг */
+  document.querySelectorAll("[data-pay]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var t = document.getElementById("services");
+      if (!t) return;
+      var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      t.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+      var h = document.getElementById("services-title");
+      if (h) h.focus({ preventScroll: true });
+    });
+  });
   document.querySelectorAll("[data-buy]").forEach(function (b) {
     b.addEventListener("click", function () { openPay(b, PRODUCTS[b.getAttribute("data-buy")]); });
   });
